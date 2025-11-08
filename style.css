@@ -1,0 +1,74 @@
+body{
+color: #21022d;
+background-color: #e2d8e7;
+margin:0px;
+padding: 0px;
+} 
+
+.conteudo{
+   border: 24px solid white;
+   background-color: #e2d8e7;
+}
+
+img{
+width: 150px; 
+height: 150px;  
+padding-left: 64px; 
+}
+
+
+#cabeçalho1{
+    background-color: #21022d;
+}
+
+.cabeçalho2{
+    margin: 0px;
+    color: white;
+    background-color: #21022d;
+    text-align: center;
+    padding: 8px;
+}
+#cardapio{
+   margin: 16px;
+   padding-left: 30px;
+   position: relative;
+   left: -24px;
+   padding-bottom: 32px;
+   padding-top: 16px;
+}
+
+.titulo4{
+    padding-left: 64px;
+}
+
+.vitaminas{
+    font-size: 14px;
+ padding-left: 64px;
+}
+
+#titulo3{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 64px;
+    margin-bottom: 32px;
+}
+
+#zero{
+    height: 300px;
+    width: 600px;
+    margin: 0px 380px;
+    margin-bottom: 16px;
+}
+
+footer{
+text-align: center;
+background-color: #21022d;
+color: white;
+padding: 8px;
+font-size: 12px;
+margin-top: 0px;
+}
+
+h2{
+    margin-bottom: 32px;
+}
